@@ -1,151 +1,135 @@
-
 <p align="center">
-  <img src="./github-banner.png" alt="Paridhi Sureka | Data Analytics, Business Intelligence and Python" width="100%">
+  <img src="./github-banner.png" alt="Paridhi Sureka | AI-Driven Data Analytics & Business Intelligence" width="100%">
 </p>
 
-# Hi, I'm Paridhi Sureka 👋
+<h1 align="center">Paridhi Sureka</h1>
+<h3 align="center">AI-Driven Data Analytics · Business Intelligence · Power BI · SQL · Python</h3>
 
-### Data Analytics | Business Intelligence | SQL | Power BI | Python
-
-I'm an MCA student with a commerce background, interested in using data, technology, and business understanding to solve real-world problems.
-
-My background in accounts, financial reporting, business operations, and administration helps me approach data not just technically, but from a business perspective — understanding what the numbers mean and how they can support better decisions.
-
----
-
-### 🧭 What I'm Focused On
-
-- 📊 Data Analytics & Business Intelligence
-- 🗄️ SQL & Database Management
-- 📈 Data Visualization & Dashboard Development
-- 🐍 Python for Data Analysis
-- 💡 Turning business data into meaningful insights
+<p align="center">
+  MCA Candidate &amp; Commerce Graduate bridging <b>financial acumen, business intelligence, and applied AI</b>.<br>
+  I turn raw operational and financial data into interactive dashboards, automated workflows, and AI-powered decision tools.
+</p>
 
 ---
 
-### 🛠️ Tech Stack
-
-#### Data Analytics & Business Intelligence
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-#### Programming & Development
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-#### Databases & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-### 🚀 Featured Projects
+### 🚀 Featured Work
 
 <table>
-<tr>
-<td width="100%">
-
-#### 🧠 [NoteMind AI](https://github.com/Paridhi005/NoteMind-AI)
-
-**AI-Powered Academic Knowledge Assistant**
-
-An AI-powered study platform that transforms uploaded PDF notes into interactive learning resources.
-
-- 📄 PDF uploads and notebook management
-- 💬 Context-based AI question answering
-- 📝 Automated summaries and quizzes
-- 🎴 AI-generated flashcards
-
-**Technologies**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=flat&logo=googlegemini&logoColor=white)
-
-[View Repository →](https://github.com/Paridhi005/NoteMind-AI)
-
-</td>
-</tr>
-<tr>
-<td width="100%">
-
-#### 🤟 SilentSign
-
-**Real-Time AI-Based Sign Language Interpreter**
-
-An accessibility-focused application designed to support communication through gesture recognition and speech processing.
-
-- Real-time gesture recognition
-- Sign-to-text conversion
-- Speech-to-text and text-to-speech
-- AI-assisted communication
-
-**Technologies:** React.js · Node.js · Express.js · MongoDB · AI
-
-*Repository and documentation coming soon.*
-
-</td>
-</tr>
-<tr>
-<td width="100%">
-
-#### 📊 Data Analytics Portfolio
-
-**SQL | Python | Power BI | Tableau**
-
-A growing collection of practical analytics projects focused on transforming raw data into meaningful business insights.
-
-- SQL-based data exploration
-- Python data analysis
-- Business intelligence dashboards
-- Data visualization and storytelling
-
-<sub>🚧 Currently in development</sub>
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 <a href="https://github.com/Paridhi005/Power-BI-Data-Analytics-Portfolio">Power BI Analytics Portfolio</a></h4>
+      <p><b>BI Dashboards · Power Query ETL · Data Modeling</b></p>
+      <p>End-to-end Power BI case studies led by the <b>Data Professional Survey Breakdown</b> (630 global respondents, 27 fields):</p>
+      <ul>
+        <li>Parsed salary brackets &amp; standardized free-text responses in Power Query</li>
+        <li>Built executive KPI cards, treemaps, gauges &amp; stacked comparisons</li>
+        <li>Benchmarked role compensation &amp; Work/Life vs. Salary satisfaction gaps</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+        <img src="https://img.shields.io/badge/Power_Query-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+        <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 <a href="https://github.com/Paridhi005/NoteMind-AI">NoteMind AI</a></h4>
+      <p><b>AI-Driven Academic Knowledge Assistant</b></p>
+      <p>Full-stack generative AI platform that converts static PDF notes into structured, interactive study workflows:</p>
+      <ul>
+        <li>Context-aware Q&amp;A powered by LLM integration</li>
+        <li>Automated document summarization &amp; knowledge extraction</li>
+        <li>AI-generated quizzes and flashcards from uploaded notebooks</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat-square">
+        <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗄️ <a href="https://github.com/Paridhi005?tab=repositories">SQL, Excel &amp; Tableau Portfolios</a></h4>
+      <p><b>Data Cleaning · EDA · Visual Storytelling</b></p>
+      <p>Multi-tool analytics suite focused on operational and market insights:</p>
+      <ul>
+        <li><b>MySQL:</b> Global layoffs cleaning &amp; trend EDA (CTEs, window functions)</li>
+        <li><b>Excel:</b> Interactive 1,000-row Bike Sales dashboard with Pivot Tables &amp; slicers</li>
+        <li><b>Tableau:</b> Multi-dimensional KPI tracking &amp; visual storytelling</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+        <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+        <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤟 SilentSign</h4>
+      <p><b>Real-Time AI Sign Language Interpreter</b></p>
+      <p>Accessibility-first AI application bridging sign language and spoken communication in real time:</p>
+      <ul>
+        <li>Real-time gesture recognition &amp; sign-to-text pipeline</li>
+        <li>Integrated speech-to-text and text-to-speech modules</li>
+        <li>Full-stack MERN architecture with AI inference</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Applied_AI-8A2BE2?style=flat-square">
+        <img src="https://img.shields.io/badge/MERN_Stack-20232A?style=flat-square">
+        <sub><i>Repo coming soon</i></sub>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
 
-### 🎓 Education
+### 🛠️ Core Stack
 
-**Master of Computer Applications (MCA)**  
-Aditya Institute of Management, Technology and Research  
-University of Mumbai | 2025–2027
-
-**Bachelor of Commerce (B.Com) — Taxation & Computers**  
-Bhavan's College, University of Mumbai  
-CGPA: 9.47
+| Domain | Technologies |
+| :--- | :--- |
+| **BI & Analytics** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **AI & Python** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat-square) ![LLM APIs](https://img.shields.io/badge/LLM_APIs-10A37F?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F00?style=flat-square) ![AI-Assisted Analytics](https://img.shields.io/badge/AI_Analytics-4285F4?style=flat-square) |
+| **Databases & Dev** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
-### 📜 Certifications & Learning
+### 🎓 Education & Credentials
 
-- Microsoft Excel for Data Analyst — Infosys Springboard
-- Tableau for Data Visualization — Infosys Springboard
-- SQL for Data Analysis — Simplilearn
-- SQL for Data Science — Simplilearn
-- Learn Power BI Data Modeling with DAX — Simplilearn
-- Python for Beginners — Simplilearn
-- Python Libraries for Data Science — Simplilearn
-- Software Development Job Simulation — Datacom
+- **Master of Computer Applications (MCA)** — Aditya Institute of Management Studies and Research (AIMSR), University of Mumbai *(2025–2027)*
+- **Bachelor of Commerce (B.Com — Taxation & Computers)** — Bhavan's College, University of Mumbai *(CGPA: 9.47)*
 
-### 🌱 Currently Growing
+<details>
+<summary><b>📜 Certifications &amp; Job Simulations (8)</b></summary>
+<br>
 
-Strengthening my analytical toolkit through hands-on projects, data exploration, Python, SQL, business intelligence, and data storytelling.
+- **Learn Power BI Data Modeling with DAX** — Simplilearn
+- **Microsoft Excel for Data Analyst** — Infosys Springboard
+- **Tableau for Data Visualization** — Infosys Springboard
+- **SQL for Data Analysis** &amp; **SQL for Data Science** — Simplilearn
+- **Python for Beginners** &amp; **Python Libraries for Data Science** — Simplilearn
+- **Software Development Job Simulation** — Datacom
 
-### 🤝 Let's Connect
+</details>
 
-[LinkedIn](https://www.linkedin.com/in/paridhi-sureka-19m05/)
-  |  [Github](https://github.com/Paridhi005)
+---
 
-📍 Mumbai, India
+<div align="center">
+
+### 🤝 Let's Build Something Meaningful
+
+Open to **Data Analyst, Business Intelligence, and AI-Driven Analytics** internships, collaborations, and freelance projects.
+
+<p>
+  <a href="https://www.linkedin.com/in/paridhi-sureka-19m05/">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/Paridhi005">
+    <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
+
+<sub>📍 Mumbai, India · Always turning messy data into clear decisions.</sub>
+
+</div>
