@@ -17,6 +17,22 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🔍 <a href="https://github.com/Ashutoshpandey636/verivis-lite">VeriVis Lite</a></h4>
+      <p><b>Master's Research Project • Python, DuckDB &amp; SciPy</b></p>
+      <p>A provenance-grounded pipeline to audit &amp; auto-repair silent errors (row drops, Simpson's paradox, visual distortions) in BI dashboards and AI-generated analytics: <a href="https://verivis-lite.streamlit.app/">[Live App Demo]</a></p>
+      <ul>
+        <li><b>Led Data Integrity &amp; Benchmarking:</b> Engineered <code>Layer 1</code> (DuckDB/Pandas/SciPy) to audit data &amp; statistical anomalies.</li>
+        <li><b>Proven Statistical Rigor:</b> Built 60-case evaluations, outperforming frontier VLMs (98.3% accuracy vs. 63.3%, <i>p</i> = 9.54e-7) with 5× fewer false-positives.</li>
+        <li><b>Analysis:</b> Automated tests on supply chain/retail transaction datasets up to 541k rows.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+        <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black">
+        <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white">
+        <img src="https://img.shields.io/badge/F1_Score-98.8%25-10B981?style=flat-square">
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4>📊 <a href="https://github.com/Paridhi005/Power-BI-Data-Analytics-Portfolio">Power BI Analytics Portfolio</a></h4>
       <p><b>BI Dashboards · Power Query ETL · Data Modeling</b></p>
       <p>End-to-end Power BI case studies led by the <b>Data Professional Survey Breakdown</b> (630 global respondents, 27 fields):</p>
@@ -31,6 +47,8 @@
         <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square">
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🧠 <a href="https://github.com/Paridhi005/NoteMind-AI">NoteMind AI</a></h4>
       <p><b>AI-Driven Academic Knowledge Assistant</b></p>
@@ -48,8 +66,6 @@
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>🗄️ <a href="https://github.com/Paridhi005?tab=repositories">SQL, Excel &amp; Tableau Portfolios</a></h4>
       <p><b>Data Cleaning · EDA · Visual Storytelling</b></p>
@@ -65,6 +81,7 @@
         <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white">
       </p>
     </td>
+  <tr>
     <td width="50%" valign="top">
       <h4>🤟 SilentSign</h4>
       <p><b>Real-Time AI Sign Language Interpreter</b></p>
