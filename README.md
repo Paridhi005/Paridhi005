@@ -33,6 +33,24 @@
       </p>
     </td>
     <td width="50%" valign="top">
+      <h4>🐍 <a href="https://github.com/Paridhi005/Python-Programming-Portfolio">Python &amp; Web Scraping Portfolio</a></h4>
+      <p><b>Web Scraping · File Automation · Core Python</b></p>
+      <p>Hands-on Jupyter Notebook portfolio covering core Python, local workflow automation, and structured web data extraction:</p>
+      <ul>
+        <li><b>Indian Companies Scraper:</b> Parsed Wikipedia HTML tables into Pandas DataFrames &amp; CSVs using BeautifulSoup and Requests</li>
+        <li><b>Automated File Sorter:</b> Python script automating directory organization by file type</li>
+        <li><b>Core Foundations:</b> 8 structured notebooks covering operators, loops, functions &amp; type handling</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+        <img src="https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=flat-square">
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>📊 <a href="https://github.com/Paridhi005/Power-BI-Data-Analytics-Portfolio">Power BI Analytics Portfolio</a></h4>
       <p><b>BI Dashboards · Power Query ETL · Data Modeling</b></p>
       <p>End-to-end Power BI case studies led by the <b>Data Professional Survey Breakdown</b> (630 global respondents, 27 fields):</p>
@@ -47,8 +65,6 @@
         <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square">
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>🧠 <a href="https://github.com/Paridhi005/NoteMind-AI">NoteMind AI</a></h4>
       <p><b>AI-Driven Academic Knowledge Assistant</b></p>
@@ -66,6 +82,8 @@
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🗄️ <a href="https://github.com/Paridhi005?tab=repositories">SQL, Excel &amp; Tableau Portfolios</a></h4>
       <p><b>Data Cleaning · EDA · Visual Storytelling</b></p>
@@ -81,7 +99,6 @@
         <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white">
       </p>
     </td>
-  <tr>
     <td width="50%" valign="top">
       <h4>🤟 SilentSign</h4>
       <p><b>Real-Time AI Sign Language Interpreter</b></p>
